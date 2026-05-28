@@ -17,6 +17,15 @@ The platform also supports **multilingual email analysis**, and **visual result 
 
 ---
 
+## Source Code Notice 
+
+Source code is not publicly available.
+
+This repository is intended for showcasing project features, screenshots, and documentation only.
+
+---
+
+
 Source Code Notice 
 
 Source code is not publicly available.
